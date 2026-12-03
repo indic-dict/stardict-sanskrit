@@ -6,7 +6,7 @@
 *.ifo
 *.babylon_final
 # The below should not be in gitignore because gh-pages branch needs to include them. Manually delete from manual branch. 
-#*.tar.gz
+*.tar.gz
 # *.slob
 
 # But not these files...

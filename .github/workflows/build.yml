@@ -14,6 +14,9 @@ jobs:
   transform:
     timeout-minutes: 120
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
     # stardict-tools was missing on ubuntu-20.04 as of 20210403
 
     steps:
@@ -50,6 +53,8 @@ jobs:
 #      with:
 #        github_token: ${{ secrets.GITHUB_TOKEN }}
 #        branch: gh-pages
+    - name: Remove local tarballs before gh-pages deploy
+      run: find . -name '*.tar.gz' -delete
     - name: Deploy
       uses: peaceiris/actions-gh-pages@v3
       if: ${{ github.event_name != 'pull_request'}}
