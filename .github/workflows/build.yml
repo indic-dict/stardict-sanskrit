@@ -30,17 +30,17 @@ jobs:
 #      run: |
 #        git lfs pull
 #        head sa-head/en-entries/mw-cologne/mw-cologne.babylon
-    - uses: actions/setup-python@v2
+    - uses: actions/setup-python@v5
       with:
-        python-version: '3.15'
+        python-version: '3.12'
     - name: Install dependencies
       run: |
         lsb_release -a
         sudo apt-get update
-        sudo apt-get install -y python3-setuptools stardict-tools --fix-missing
+        sudo apt-get install -y stardict-tools --fix-missing
         git clone https://github.com/indic-dict/dict-tools.git ~/dict-tools/ --depth 1
-        sudo pip3 install lxml PyICU pyglossary
-#        Requirements as per https://github.com/ilius/pyglossary
+        git clone https://github.com/indic-dict/dict-curation.git ~/dict-curation/ --depth 1
+        pip install indic_transliteration vidyut
     - name: Build dicts
       run: |
         make full GITHUB_TOKEN="${{ secrets.GITHUB_TOKEN }}"  OVERWRITE="${{ github.event.inputs.overwrite||'false' }}"
