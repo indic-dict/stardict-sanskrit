@@ -21,7 +21,7 @@ jobs:
 
     steps:
     - name: Checkout
-      uses: actions/checkout@master
+      uses: actions/checkout@v7
       with:
         submodules: true
         fetch-depth: 1
@@ -30,7 +30,7 @@ jobs:
 #      run: |
 #        git lfs pull
 #        head sa-head/en-entries/mw-cologne/mw-cologne.babylon
-    - uses: actions/setup-python@v5
+    - uses: actions/setup-python@v7
       with:
         python-version: '3.12'
     - name: Install dependencies
@@ -56,7 +56,7 @@ jobs:
     - name: Remove local tarballs before gh-pages deploy
       run: find . -name '*.tar.gz' -delete
     - name: Deploy
-      uses: peaceiris/actions-gh-pages@v3
+      uses: peaceiris/actions-gh-pages@v4
       if: ${{ github.event_name != 'pull_request'}}
       with:
         github_token: ${{ secrets.GITHUB_TOKEN }}
