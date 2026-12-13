@@ -2,7 +2,7 @@
 #bookname=Bohtlingk-Sanskrit-Worterbuch-in-kurzerer-Fassung (sa-de)
 #stripmethod=keep
 #sametypesequence=h
-#description=Data from https://www.sanskrit-lexicon.uni-koeln.de/ as on 2026-07-11
+#description=Data from https://www.sanskrit-lexicon.uni-koeln.de/ as on 2026-12-13
 
 अ|अं|अः
 1. अ Pron. der 3ten Person. Davon अस्मै꣫, अस्यै꣫, अस्मा꣫त्, अस्या꣫स्, अस्य꣫, अस्मि꣫न्, अस्या꣫म्, आभ्या꣫म्, एभि꣫स्, आभि꣫स्, एभ्य꣫स्, आभ्य꣫स्, एषा꣫म्, आसा꣫म् एषु꣫, आसु꣫ Diesem, diesem hier u. s. w. Unbetont Subst. ihm, ihr u. s. w. Vgl. अयम्, अया, इदम्, इम, इयम्, एन, एना.<BR><a href="https://dub.sh/cslp?dict=PW&page=1-001-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
@@ -20893,7 +20893,7 @@
 अपुनर्भाविन्
 अपुनर्भाविन् Adj.<BR>— 1〉 nicht wiederkehrend, der letzte VEṆĪS. 115.<BR>— 2〉 nicht wiedergeboren werdend.<BR><a href="https://dub.sh/cslp?dict=PW&page=1-077-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-अपुनःसंभव
+अपुनःसंभव|अपुनःसम्भव
 अपुनःसंभव Adj. (f. आ) nicht wieder erstehend.<BR><a href="https://dub.sh/cslp?dict=PW&page=1-077-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 अपुमंस्
@@ -41200,7 +41200,7 @@
 अस्थिसंधि|अस्थिसन्धि|अस्थिसन्धिः
 अस्थिसंधि m. Gelenk CARAKA. 1,11.<BR><a href="https://dub.sh/cslp?dict=PW&page=1-153-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-अस्थिसंभव|अस्थिसम्भव|अस्थिसंभवः
+अस्थिसंभव
 अस्थिसंभव<BR>— 1〉 Adj. aus Knochen gebildet MBH. 1,33,20.<BR>— 2〉 *m. Mark.<BR><a href="https://dub.sh/cslp?dict=PW&page=1-153-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 अस्थिसार|अस्थिसारः
@@ -52114,7 +52114,7 @@
 आसमुद्रान्तम्
 आसमुद्रान्तम् Adv. dass. R. 4,37,3 (˚न्ते gedr.). समुद्रान्ते R. ed. Bomb.<BR><a href="https://dub.sh/cslp?dict=PW&page=1-194-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-आसंबाध|आसम्बाध
+आसंबाध
 आसंबाध Adj. beengt, vollgedrängt.<BR><a href="https://dub.sh/cslp?dict=PW&page=1-194-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 आसय
@@ -59641,7 +59641,7 @@
 उदमेहिन्
 उदमेहिन् Adj. = उदकमेहिन् CARAKA^1. 2,4.<BR>[1] Correction submitted by Dhaval Patel, Jim Funderburk. on 20160103. Reference: https://github.com/sanskrit-lexicon/CORRECTIONS/issues/216. note: It is not a typo. Print error..<BR><a href="https://dub.sh/cslp?dict=PW&page=1-228-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-उदम्भस्
+उदम्भस्|उदंभस्
 उदम्भस् Adj. reichlich mit Wasser versehen.<BR><a href="https://dub.sh/cslp?dict=PW&page=1-228-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 उदय|उदयः
@@ -89020,7 +89020,7 @@
 किंनामन्
 किंनामक (f. ˚मिका), ˚नामधेय und ˚नामन् (182,28) Adj. welchen Namen führend?<BR><a href="https://dub.sh/cslp?dict=PW&page=2-065-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-किंनिमित्त
+किंनिमित्त|किन्निमित्त
 किंनिमित्त Adj. welche Veranlassung habend?<BR><a href="https://dub.sh/cslp?dict=PW&page=2-065-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 किप्प
@@ -89131,7 +89131,7 @@
 किंप्रकारम्|किम्प्रकारम्
 *किंप्रकारम् Adv. auf welche Weise?<BR><a href="https://dub.sh/cslp?dict=PW&page=2-066-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-किंप्रभाव|किम्प्रभाव
+किंप्रभाव
 किंप्रभाव Adj. wie mächtig?<BR><a href="https://dub.sh/cslp?dict=PW&page=2-066-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 किंप्रभु|किम्प्रभु|किम्प्रभुः
@@ -89146,7 +89146,7 @@
 किंफल
 किंफल Adj. was für Frucht bringend? DAŚAK. 52,7.<BR><a href="https://dub.sh/cslp?dict=PW&page=2-066-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-किंबल
+किंबल|किम्बल
 किंबल Adj. wie mächtig?<BR><a href="https://dub.sh/cslp?dict=PW&page=2-066-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 किंभरा|किम्भरा
@@ -92173,7 +92173,7 @@
 कुमुदपुष्पा
 कुमुदपुष्पा f. N. pr. eines Gandharva-Mädchens. KĀRAṆḌ. 5,5.<BR><a href="https://dub.sh/cslp?dict=PW&page=2-078-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-कुमुदबन्धु|कुमुदबंधु
+कुमुदबन्धु|कुमुदबंधु|कुमुदबन्धुः
 *कुमुदबन्धु und *˚बान्धव m. der Mond.<BR><a href="https://dub.sh/cslp?dict=PW&page=2-078-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 कुमुदबान्धव|कुमुदबांधव|कुमुदबान्धवः
@@ -92401,7 +92401,7 @@
 कुम्भसंधि|कुम्भसन्धि|कुंभसंधि|कुम्भसन्धिः
 *कुम्भसंधि m. die Gegend zwischen den beiden Stirnerhebungen beim Elephanten.<BR><a href="https://dub.sh/cslp?dict=PW&page=2-079-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-कुम्भसंभव|कुम्भसम्भव|कुंभसंभव|कुम्भसम्भवः
+कुम्भसंभव|कुम्भसम्भव|कुंभसंभव|कुम्भसंभवः|कुम्भसम्भवः
 कुम्भसंभव m. Bein.<BR>— 1〉 Agastyaʼs Spr. 7837.<BR>— 2〉 Nārāyaṇaʼs.<BR><a href="https://dub.sh/cslp?dict=PW&page=2-079-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 कुम्भसर्पिस्
@@ -96169,7 +96169,7 @@
 कृत्रिमरत्न
 *कृत्रिमरत्न n. Glas NIGH. PR.<BR><a href="https://dub.sh/cslp?dict=PW&page=2-093-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-कृत्रिमार्ति
+कृत्रिमार्ति|कृत्रिमार्त्ति
 कृत्रिमार्ति Adj. sich traurig stellend DAŚAK. 64,9.<BR><a href="https://dub.sh/cslp?dict=PW&page=2-093-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 कृत्वन्
@@ -99025,7 +99025,7 @@
 कोङ्काण
 *कोङ्काण Adj. (f. ई) wohl aus Koṅkaṇa stammend (Pferd). Richtiger wohl कौङ्काणी (die Länge metrisch). Vgl. कौङ्कणोद्भूत.<BR><a href="https://dub.sh/cslp?dict=PW&page=2-102-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-कोंकार|कोङ्कार
+कोंकार
 कोंकार m. der Laut कोद् oder कोम्.<BR><a href="https://dub.sh/cslp?dict=PW&page=2-102-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 कोङ्गि
@@ -111748,13 +111748,13 @@
 गर्भसमय
 गर्भसमय m. = गर्भकाल 2〉.<BR><a href="https://dub.sh/cslp?dict=PW&page=2-159-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-गर्भसंभव|गर्भसम्भव|गर्भसंभवः
+गर्भसंभव
 गर्भसंभव m. Entstehung einer Leibesfrucht, das Schwangerwerden.<BR><a href="https://dub.sh/cslp?dict=PW&page=2-159-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 गर्भसंभवा|गर्भसम्भवा
 *गर्भसंभवा f. eine Art Kardamomen GAL.<BR><a href="https://dub.sh/cslp?dict=PW&page=2-159-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-गर्भसंभूति|गर्भसम्भूति|गर्भसंभूतिः
+गर्भसंभूति
 गर्भसंभूति f. = गर्भसंभव.<BR><a href="https://dub.sh/cslp?dict=PW&page=2-159-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 गर्भसुभग
@@ -155866,7 +155866,7 @@
 दण्डदास|दंडदास|दण्डदासः
 दण्डदास m. Sclave in Folge einer nicht abgetragenen Geldstrafe.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-064-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-दण्डदेवकुल
+दण्डदेवकुल|दंडदेवकुल
 दण्डदेवकुल PAÑCAT. 128,25 fehlerhaft für खण्डदेवकुल ein verfallener Tempel, wie ed. Bomb. 2,27,20 liest.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-064-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 दण्डधर|दंडधर|दण्डधरः
@@ -172033,7 +172033,7 @@
 द्वंद्वचारिन्|द्वन्द्वचारिन्
 द्वंद्वचर und *˚चारिन् m. Anas casarca.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-132-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-द्वंद्वभाव
+द्वंद्वभाव|द्वन्द्वभाव|द्वन्द्वभावः
 द्वंद्वभाव m. Zwietracht.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-132-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 द्वंद्वभूत
@@ -172042,7 +172042,7 @@
 द्वंद्वयुद्ध|द्वन्द्वयुद्ध
 द्वंद्वयुद्ध n. Zweikampf.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-132-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-द्वंद्वयोधिन्
+द्वंद्वयोधिन्|द्वन्द्वयोधिन्
 द्वंद्वयोधिन् Adj. Pl. paarweise kämpfend.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-132-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 द्वंद्वलक्षणवाद
@@ -189085,7 +189085,7 @@
 निरहंकारिन्
 निरहंकारिन् Adj. frei vom Gefühl des Ichs.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-210-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-निरहंकृत|निरहङ्कृत
+निरहंकृत
 निरहंकृत Adj.<BR>— 1〉 keine Persönlichkeit habend, unpersönlich.<BR>— 2〉 nicht selbstsüchtig.<BR>— 3〉 frei von Hochmuth, anspruchlos HEMĀDRI 1,89,7.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-210-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 निरहंकृति|निरहङ्कृति
@@ -189094,13 +189094,13 @@
 निरहंक्रिय|निरहङ्क्रिय
 निरहंक्रिय Adj. keine Persönlichkeit habend, unpersönlich.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-210-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-निरहंक्रिया|निरहङ्क्रिया
+निरहंक्रिया
 निरहंक्रिया f. Abwesenheit aller Selbstsucht.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-210-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 निरहम्
 निरहम् Adj. Nomin. frei von Selbstsucht.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-210-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-निरहंमति|निरहम्मति
+निरहंमति
 निरहंमति Adj. dass.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-210-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 निरहंमान|निरहम्मान
@@ -191251,7 +191251,7 @@
 निर्विसर्ग
 निर्विसर्ग Adj. ohne Visarga (gramm.) Comm. [<a href="https://dub.sh/cslp?dict=PW&page=3-220-a" target="_blank">Page3-220-a</a>] zu MṚCCH. 14,5.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-219-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-निर्विहंग|निर्विहङ्ग
+निर्विहंग
 निर्विहंग Adj. ohne Vögel.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-220-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 निर्विहार
@@ -193603,10 +193603,10 @@
 निःसचिव
 निःसचिव Adj. ohne Minister.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-230-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-निःसंचार|निःसञ्चार|निःसंचारः
+निःसंचार
 1. निःसंचार m. das Nichtlustwandeln.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-230-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-निःसंचार|निःसञ्चार|निःसंचारः
+निःसंचार
 2. निःसंचार Adj. nicht ausgehend, das Haus nicht verlassend.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-230-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 निःसंज्ञ
@@ -193624,7 +193624,7 @@
 निःसंदिग्ध|निःसन्दिग्ध
 निःसंदिग्ध Adj. nicht zweifelhaft, worüber keine Ungewissheit besteht. ˚म Adv. ohne allen Zweifel, bestimmt, gewiss.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-230-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-निःसंदेह|निःसन्देह
+निःसंदेह
 निःसंदेह Adj. (f. आ) und ˚म् Adv. dass.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-230-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 निःसंधि|निःसन्धि|निःसन्धिः
@@ -193639,7 +193639,7 @@
 निःसंपात|निःसम्पात|निःसंपातः|निःसम्पातः
 निःसंपात<BR>— 1〉 Adj. keinen Durchgang gestattend.<BR>— 2〉 *m. Mitternacht.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-230-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-निःसंबाध|निःसम्बाध
+निःसंबाध
 निःसंबाध Adj. frei von Menschengewühl.<BR><a href="https://dub.sh/cslp?dict=PW&page=3-230-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 निःसंभ्रम|निःसम्भ्रम
@@ -200509,10 +200509,10 @@
 पतंगराज
 पतंगराज m. Bein. Garuḍaʼs.<BR><a href="https://dub.sh/cslp?dict=PW&page=4-015-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-पतंगवृत्ति
+पतंगवृत्ति|पतङ्गवृत्ति
 1. पतंगवृत्ति f. das Benehmen der Lichtmotte, so v. a. die grösste Unbesonnenheit 325,11.<BR><a href="https://dub.sh/cslp?dict=PW&page=4-015-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-पतंगवृत्ति
+पतंगवृत्ति|पतङ्गवृत्ति
 2. पतंगवृत्ति Adj. sich wie eine Lichtmotte benehmend, [<a href="https://dub.sh/cslp?dict=PW&page=4-015-b" target="_blank">Page4-015-b</a>] so v. a. im höchsten Grade unbesonnen 180,2.<BR><a href="https://dub.sh/cslp?dict=PW&page=4-015-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 पतंगिनी
@@ -273553,7 +273553,7 @@
 महासंहिता
 महासंहिता f. eine grosse Verbindung.<BR><a href="https://dub.sh/cslp?dict=PW&page=5-054-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-महासंकट
+महासंकट|महासङ्कट
 महासंकट n. eine grosse Gefahr, — Noth.<BR><a href="https://dub.sh/cslp?dict=PW&page=5-054-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 महासंघिक
@@ -299908,7 +299908,7 @@
 राजतनय
 राजतनय<BR>— 1〉 m. Fürstensohn, Prinz.<BR>— 2〉 f. आ Fürstentochter, Prinzessin.<BR><a href="https://dub.sh/cslp?dict=PW&page=5-178-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-राजतरंगिणी
+राजतरंगिणी|राजतरङ्गिणी
 राजतरंगिणी f.<BR>— 1〉 Titel verschiedener Chroniken von Kāśmīra. ˚संग्रह m. BÜHLER, Rep. No. 176. fgg.<BR>— 2〉 ein Frauenname VĀS.<BR><a href="https://dub.sh/cslp?dict=PW&page=5-178-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 राजतरणी
@@ -324874,7 +324874,7 @@
 वार्त्तावृत्ति
 वार्त्तावृत्ति Adj. von einem Gewerbe lebend BHĀG. P. 7,11,15.<BR><a href="https://dub.sh/cslp?dict=PW&page=6-069-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-वार्त्ताव्यतिकर
+वार्त्ताव्यतिकर|वार्ताव्यतिकर|वार्त्ताव्यतिकरः
 वार्त्ताव्यतिकर m. eine schlimme Nachricht PAÑCAT. ed. Bomb. 2,29,4. 5.<BR><a href="https://dub.sh/cslp?dict=PW&page=6-069-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 वार्त्ताशिन्|वार्ताशिन्
@@ -339364,7 +339364,7 @@
 विसंचारिन्|विसञ्चारिन्
 विसंचारिन् Adj. hinundher schweifend (Geist).<BR><a href="https://dub.sh/cslp?dict=PW&page=6-138-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-विसंज्ञ|विसञ्ज्ञ
+विसंज्ञ
 विसंज्ञ Adj. (f. आ) bewusstlos.<BR><a href="https://dub.sh/cslp?dict=PW&page=6-138-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 विसंज्ञागति
@@ -339391,7 +339391,7 @@
 विसंधिक
 विसंधिक Adj. = 2. विसंधि 3〉.<BR><a href="https://dub.sh/cslp?dict=PW&page=6-138-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-विसंनाह|विसन्नाह
+विसंनाह
 विसंनाह Adj. ungepanzert.<BR><a href="https://dub.sh/cslp?dict=PW&page=6-138-c" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 विसमाप्ति
@@ -394369,7 +394369,7 @@
 ससंध
 ससंध Adj. (f. आ) R. GORR. 2,105,18 fehlerhaft für ससंध्य.<BR><a href="https://dub.sh/cslp?dict=PW&page=7-097-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-ससंध्य|ससन्ध्य
+ससंध्य
 ससंध्य Adj. (f. आ) mit der Morgenröthe sich berührend R. 2,96,19.<BR><a href="https://dub.sh/cslp?dict=PW&page=7-097-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 ससंनाम
@@ -412474,7 +412474,7 @@
 सुसंभृति|सुसम्भृति
 सुसंभृति f. gehöriges Zusammenbringen der erforderlichen Dinge NAIṢ. 8,22.<BR><a href="https://dub.sh/cslp?dict=PW&page=7-173-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-सुसंभ्रम|सुसम्भ्रम
+सुसंभ्रम
 सुसंभ्रम m. heftige Aufregung und die daraus hervorgehende Hast Spr. 2144.<BR><a href="https://dub.sh/cslp?dict=PW&page=7-173-a" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 सुसंभ्रान्त
@@ -465433,7 +465433,7 @@
 द्रव्यप्रकल्पन
 द्रव्यप्रकल्पन n. das Herbeischaffen des Opfermaterials ĀPAST. ŚR. 4,1,2.<BR><a href="https://dub.sh/cslp?dict=PW&page=6-302-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-द्वंद्वसंप्रहार|द्वन्द्वसम्प्रहार
+द्वंद्वसंप्रहार
 द्वंद्वसंप्रहार m. Zweikampf mit (सह) UTTARAR. 93,14. 15 (121,8. 9).<BR><a href="https://dub.sh/cslp?dict=PW&page=6-302-b" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 द्वारस्थूणा
@@ -498040,7 +498040,7 @@
 द्वंद्व|द्वन्द्व|द्वंद्वं|द्वन्द्वं|द्वन्द्वः
 द्वंद्व III. Loc. so v. a. unter vier Augen R. 7,103,11.<BR><a href="https://dub.sh/cslp?dict=PW&page=7-349-d" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
-द्वंद्वसंप्रहार|द्वन्द्वसम्प्रहार
+द्वंद्वसंप्रहार
 द्वंद्वसंप्रहार 6.<BR><a href="https://dub.sh/cslp?dict=PW&page=7-349-d" target="_blank">PDF</a><BR><a href="https://dub.sh/cslc?dict=pw" target="_blank">Correction</a>
 
 द्वयद्वयसमापत्ति
