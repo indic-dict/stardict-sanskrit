@@ -39,8 +39,7 @@ jobs:
         sudo apt-get update
         sudo apt-get install -y stardict-tools --fix-missing
         git clone https://github.com/indic-dict/dict-tools.git ~/dict-tools/ --depth 1
-        git clone https://github.com/indic-dict/dict-curation.git ~/dict-curation/ --depth 1
-        pip install indic_transliteration vidyut
+        pip install dict_curation
     - name: Build dicts
       run: |
         make full GITHUB_TOKEN="${{ secrets.GITHUB_TOKEN }}"  OVERWRITE="${{ github.event.inputs.overwrite||'false' }}"
